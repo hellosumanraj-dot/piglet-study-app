@@ -23,6 +23,7 @@ async function newSession(env, userId) {
 }
 
 async function route(req, env) {
+  if (!['/api/', '/auth/'].some(s => new URL(req.url).pathname.startsWith(s))) return env.ASSETS.fetch(req);
   const url = new URL(req.url), path = url.pathname, back = url.origin + '/auth/callback', ip = req.headers.get('CF-Connecting-IP') || 'local';
   if (req.method !== 'GET' && req.headers.get('Origin') !== url.origin) return json({ error: 'origin' }, 403);
   if (await limited(env, ip, 120)) return json({ error: 'slow down' }, 429);
