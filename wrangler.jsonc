@@ -3,5 +3,5 @@
   "compatibility_date": "2026-12-01",
   "pages_build_output_dir": "./public",
   "d1_databases": [{ "binding": "DB", "database_name": "piglet", "database_id": "1b91ac8d-c801-4871-b571-10b25acf7287" }],
-  "vars": { "GOOGLE_CLIENT_ID": "PASTE_CLIENT_ID" },
+  "vars": { "GOOGLE_CLIENT_ID": "797212243666-29q5236960iv819mivbpcv48lojs6sf3.apps.googleusercontent.com" },
 }
