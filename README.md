@@ -17,3 +17,4 @@ Consent screen "Testing" mode mein ho to sirf test users login kar sakte hain. S
 - Crashes: upar wale command mein type='error'
 - App kitni baar khuli: type='open'
 - Purana database wapas lana: `npx wrangler d1 time-travel restore piglet --timestamp=...`
+.
